@@ -311,8 +311,21 @@ start:
 			continue;
 		case CTLQUOTEMARK:
 			/* "$@" syntax adherence hack */
-			if (!inquotes && !memcmp(p, dolatstr + 1,
-						 DOLATSTRLEN - 1)) {
+			/*
+			 * iSH-AOK: strncmp, not memcmp. The word can end
+			 * sooner than DOLATSTRLEN - 1 bytes from here (`' '`
+			 * ends two bytes later), and memcmp may read all five
+			 * -- clang inlines it as word loads. A copied parse
+			 * tree (copyfunc, the fork handoff) puts its last
+			 * string at the end of its block, and when that block
+			 * ended a mapped region the over-read faulted and took
+			 * the whole app down (start-wayland.sh's
+			 * `$(tr '\0' ' ' < ...)`, bip, 2026-10-02). dolatstr
+			 * has no NUL in those bytes, so strncmp stops at the
+			 * word's end with the same answer.
+			 */
+			if (!inquotes && !strncmp(p, dolatstr + 1,
+						  DOLATSTRLEN - 1)) {
 				p = evalvar(p + 1, flag | EXP_QUOTED) + 1;
 				goto start;
 			}
