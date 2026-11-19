@@ -909,7 +909,7 @@ commandcmd(argc, argv)
 
 
 /*
- * iSH-AOK: shell functions, out and back.
+ * AOK-iSH: shell functions, out and back.
  *
  * The funcnode is COPIED rather than shared. Sharing would be tempting -- a
  * function's tree never changes once defined, and both shells are in one

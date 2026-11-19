@@ -38,7 +38,7 @@ struct shparam {
 	int nparam;		/* # of positional parameters (without $0) */
 	unsigned char malloc;	/* if parameter list dynamically allocated */
 	char **p;		/* parameter list */
-	/* NOT libc's optind, and it must not share the name: iSH-AOK
+	/* NOT libc's optind, and it must not share the name: AOK-iSH
 	 * force-includes kernel/native_libc.h, whose
 	 * `#define optind (*nlibc_optindp())` turns this field
 	 * declaration into a function and fails the build. This is

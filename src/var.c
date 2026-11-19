@@ -106,7 +106,7 @@ __thread struct var varinit[] = {
 STATIC __thread struct var *vartab[VTABSIZE];
 
 /*
- * iSH-AOK: the address of a thread-local is not a compile-time constant, so
+ * AOK-iSH: the address of a thread-local is not a compile-time constant, so
  * the globals that point INTO another global cannot say so in their
  * initializers any more (tools/dash-tls-rewrite.py, and the reason the
  * conversion exists at all is in deps/dash/src/aok_fork.c). Each file fixes up
@@ -692,7 +692,7 @@ findvar(struct var **vpp, const char *name)
 
 
 /*
- * iSH-AOK: the variable table, out and back.
+ * AOK-iSH: the variable table, out and back.
  *
  * A subshell here is a re-launched dash on its own thread, so it cannot
  * inherit this table by inheriting the address space -- vartab is __thread

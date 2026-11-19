@@ -105,7 +105,7 @@ int waitcmd(int, char **);
 struct job *makejob(union node *, int);
 int forkshell(struct job *, union node *, int);
 /*
- * iSH-AOK: these three were file-statics, and are declared here because
+ * AOK-iSH: these three were file-statics, and are declared here because
  * aok_fork.c needs them -- it is the parent half of fork-by-relaunch and does
  * exactly the job bookkeeping forkshell used to do around fork(). Exported
  * rather than duplicated: two copies of "record the child in the job table"

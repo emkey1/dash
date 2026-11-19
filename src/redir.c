@@ -358,7 +358,7 @@ openhere(union node *redir)
 	}
 
 	/*
-	 * iSH-AOK: no writer process. Upstream forks one because a document
+	 * AOK-iSH: no writer process. Upstream forks one because a document
 	 * larger than the pipe buffer cannot be written before the reader has
 	 * started; a descriptor that already HOLDS the text has the same
 	 * property and needs nothing running alongside it. See aok_here_fd.

@@ -404,7 +404,7 @@ out:
 	if (likely(!setjmp(loc.loc)))
 		setjobctl(0);
 	flushall();
-	/* iSH-AOK: the one path every dash leaves through, and so the place a
+	/* AOK-iSH: the one path every dash leaves through, and so the place a
 	 * re-launched child releases the handoff it was given. _exit reclaims
 	 * nothing here -- the heap belongs to the app, not to this task. */
 	aok_fork_child_release();
@@ -452,7 +452,7 @@ void sigblockall(sigset_t *oldmask)
 
 
 /*
- * iSH-AOK: the traps a re-launched subshell inherits, which is NOT all of them.
+ * AOK-iSH: the traps a re-launched subshell inherits, which is NOT all of them.
  *
  * FORKRESET above is the rule: a forked child frees every trap that has a
  * command and keeps the ones set to SIG_IGN (`trap "" INT`), because POSIX
