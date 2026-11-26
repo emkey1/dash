@@ -95,7 +95,7 @@ main(int argc, char **argv)
 	struct stackmark smark;
 	int login;
 
-	/* AOK-iSH: before ANYTHING. The stack allocator's own pointers are
+	/* AOK-Workstation: before ANYTHING. The stack allocator's own pointers are
 	 * among these, so stalloc() -- which the setjmp handler path reaches
 	 * through exitreset() -- reads a null stackp until this has run. */
 	aok_fix_tables();
@@ -152,7 +152,7 @@ main(int argc, char **argv)
 	init();
 	setstackmark(&smark);
 	/*
-	 * AOK-iSH: a re-launched subshell (aok_fork.c) takes over here and
+	 * AOK-Workstation: a re-launched subshell (aok_fork.c) takes over here and
 	 * never comes back. AFTER init(), because it sets variables and
 	 * defines functions on top of an initialised shell; INSTEAD OF
 	 * procargs, because its argv is a handoff token rather than a command

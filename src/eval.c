@@ -498,7 +498,7 @@ evalsubshell(union node *n, int flags)
 	}
 	jp = makejob(n, 1);
 	{
-		/* AOK-iSH: fork by re-launch (aok_fork.c). The child's arm of
+		/* AOK-Workstation: fork by re-launch (aok_fork.c). The child's arm of
 		 * the old `if (forkshell(...) == 0)` cannot live here any more
 		 * -- the child is a fresh dash on another guest task, not this
 		 * function on another stack -- so what it used to do is
@@ -600,7 +600,7 @@ evalpipe(union node *n, int flags)
 			}
 		}
 		{
-			/* AOK-iSH: the descriptor work the child used to do
+			/* AOK-Workstation: the descriptor work the child used to do
 			 * between fork() and evaltreenr becomes posix_spawn
 			 * file actions, because the child does not exist yet
 			 * when the decision is made. Same three moves, same
@@ -657,7 +657,7 @@ evalbackcmd(union node *n, struct backcmd *result)
 		sh_error("Pipe call failed");
 	jp = makejob(n, 1);
 	{
-		/* AOK-iSH: as evalpipe above. ifsfree() is not passed on --
+		/* AOK-Workstation: as evalpipe above. ifsfree() is not passed on --
 		 * upstream calls it in the child to release the parent's IFS
 		 * working state before a long-lived subshell, and a
 		 * re-launched child never had it. */
@@ -922,7 +922,7 @@ bail:
 		/* Fork off a child process if necessary. */
 		if (!(flags & EV_EXIT) || have_traps()) {
 			INTOFF;
-			/* AOK-iSH: spawns the command rather than forking a
+			/* AOK-Workstation: spawns the command rather than forking a
 			 * dash that would immediately exec it. See
 			 * aok_fork.c. */
 			jp = aok_vforkexec(cmd, argv, path, cmdentry.u.index);
@@ -1181,7 +1181,7 @@ eprintlist(struct output *out, struct strlist *sp, int sep)
 
 
 /*
- * AOK-iSH: funcline is a file-static, and it is what $LINENO is measured
+ * AOK-Workstation: funcline is a file-static, and it is what $LINENO is measured
  * against inside a function, so a re-launched subshell has to be told it.
  */
 int

@@ -1,5 +1,5 @@
 /*-
- * Copyright (c) 2026 AOK-iSH contributors
+ * Copyright (c) 2026 AOK-Workstation contributors
  * All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without
@@ -43,7 +43,7 @@
  *              output is.
  *     License: GPL-2+
  *
- * AOK-iSH ships in an App Store build, where GPL of any version is a problem --
+ * AOK-Workstation ships in an App Store build, where GPL of any version is a problem --
  * the FSF's position on Apple's Usage Rules covers all versions, not only v3 --
  * so the GPL file is removed from this tree entirely and this replaces it.
  * Written from the INTERFACE its two callers require, not from the original:
@@ -64,7 +64,7 @@
  * not have simply is not emitted and one it has that this list does not know
  * still gets a usable name from the numeric fallback below.
  *
- * WHICH NUMBERING THIS TABLE IS INDEXED BY, since AOK-iSH compiles dash as a
+ * WHICH NUMBERING THIS TABLE IS INDEXED BY, since AOK-Workstation compiles dash as a
  * native program against its own shim and the answer is not obvious. It is the
  * HOST's, and that is correct, because the shim translates at every boundary
  * rather than letting the two numberings meet:

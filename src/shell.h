@@ -104,7 +104,7 @@ static inline int max_int_length(int bytes)
 }
 
 /*
- * AOK-iSH: the per-thread table fixups.
+ * AOK-Workstation: the per-thread table fixups.
  *
  * dash's globals are __thread here, so that a shell and the child it forked by
  * re-launch -- two guest tasks, two threads, one address space -- do not write

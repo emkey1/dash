@@ -312,7 +312,7 @@ start:
 		case CTLQUOTEMARK:
 			/* "$@" syntax adherence hack */
 			/*
-			 * AOK-iSH: strncmp, not memcmp. The word can end
+			 * AOK-Workstation: strncmp, not memcmp. The word can end
 			 * sooner than DOLATSTRLEN - 1 bytes from here (`' '`
 			 * ends two bytes later), and memcmp may read all five
 			 * -- clang inlines it as word loads. A copied parse

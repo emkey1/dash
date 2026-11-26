@@ -1,6 +1,6 @@
 /*
  * aok_fork.c -- fork by re-launch, for dash compiled as a native program in
- * AOK-iSH.
+ * AOK-Workstation.
  *
  * WHY THIS EXISTS
  *

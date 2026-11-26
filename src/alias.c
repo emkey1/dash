@@ -228,7 +228,7 @@ __lookupalias(const char *name) {
 
 
 /*
- * AOK-iSH: the alias table, out and back. See the note in var.c -- same
+ * AOK-Workstation: the alias table, out and back. See the note in var.c -- same
  * reason, same shape.
  */
 struct aok_aliases {

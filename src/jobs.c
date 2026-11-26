@@ -1550,7 +1550,7 @@ getstatus(struct job *job) {
 
 
 /*
- * AOK-iSH: hand the terminal to a foreground job's process group.
+ * AOK-Workstation: hand the terminal to a foreground job's process group.
  *
  * xtcsetpgrp and ttyfd are both private to this file, and aok_fork.c is the
  * only outside caller -- it does the job bookkeeping a fork used to do, but on

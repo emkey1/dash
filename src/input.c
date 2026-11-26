@@ -66,7 +66,7 @@ MKINIT __thread char basebuf[IBUFSIZ];	/* buffer for top level input file */
 __thread struct parsefile *parsefile;	/* current input file */
 
 /*
- * AOK-iSH: the address of a thread-local is not a compile-time constant, so
+ * AOK-Workstation: the address of a thread-local is not a compile-time constant, so
  * the globals that point INTO another global cannot say so in their
  * initializers any more (tools/dash-tls-rewrite.py, and the reason the
  * conversion exists at all is in deps/dash/src/aok_fork.c). Each file fixes up

@@ -99,7 +99,7 @@ __thread struct output *out1;
 __thread struct output *out2;
 
 /*
- * AOK-iSH: the address of a thread-local is not a compile-time constant, so
+ * AOK-Workstation: the address of a thread-local is not a compile-time constant, so
  * the globals that point INTO another global cannot say so in their
  * initializers any more (tools/dash-tls-rewrite.py, and the reason the
  * conversion exists at all is in deps/dash/src/aok_fork.c). Each file fixes up

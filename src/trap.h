@@ -47,7 +47,7 @@ void ignoresig(int);
 void onsig(int);
 void dotrap(void);
 void setinteractive(int);
-/* AOK-iSH, see the bottom of trap.c. */
+/* AOK-Workstation, see the bottom of trap.c. */
 void aok_traps_save(char *);
 void aok_traps_load(const char *);
 void exitshell(void) __attribute__((__noreturn__));

@@ -18,7 +18,7 @@ License: public-domain
  This program is in the Public Domain.
 
 Files: src/aok_mksignames.c
-Copyright: 2026, AOK-iSH contributors
+Copyright: 2026, AOK-Workstation contributors
 Comment:
  Replaces the GPL-2+ mksignames.c, which is not present in this tree. Written
  from the interface its callers require rather than from the original, and

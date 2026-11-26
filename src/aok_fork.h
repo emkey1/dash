@@ -1,6 +1,6 @@
 /*
  * aok_fork.h -- fork by re-launch, for dash compiled as a native program in
- * AOK-iSH. The design is in aok_fork.c; this is the seam the rest of dash
+ * AOK-Workstation. The design is in aok_fork.c; this is the seam the rest of dash
  * calls through.
  */
 
