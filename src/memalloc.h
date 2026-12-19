@@ -98,4 +98,6 @@ static inline char *_STPUTC(int c, char *p) {
 #define ungrabstackstr(s, p) stunalloc((s))
 #define stackstrend() ((void *)sstrend)
 
-#define ckfree(p)	free((pointer)(p))
+/* AOK: through aok_heap.c's set, in memalloc.c */
+void aok_ckfree(pointer);
+#define ckfree(p)	aok_ckfree((pointer)(p))
